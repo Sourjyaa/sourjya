@@ -74,7 +74,6 @@ document.addEventListener('DOMContentLoaded', () => {
 
     revealElements.forEach(el => revealObserver.observe(el));
 
-    // Safety net: ensure all elements become visible within 800ms even if observer stalls
     setTimeout(() => {
       revealElements.forEach(el => el.classList.add('is-visible'));
     }, 800);
