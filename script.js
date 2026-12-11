@@ -1,14 +1,14 @@
 /* Sourjya Mukherjee — personal portfolio */
 :root {
   color-scheme: dark;
-  --bg: #111111;
-  --panel: #171717;
-  --panel-2: #1b1b1b;
+  --bg: #080808;
+  --panel: #101010;
+  --panel-2: #141414;
   --text: #efefeb;
   --muted: #a1a19b;
   --faint: #777771;
-  --line: #30302d;
-  --line-soft: #252522;
+  --line: #282825;
+  --line-soft: #1d1d1b;
   --accent: #d6d6ce;
   --max: 1160px;
   --header-h: 76px;
@@ -26,7 +26,7 @@ button { font: inherit; }
 }
 
 .container { width: min(var(--max), calc(100% - 64px)); margin-inline: auto; }
-.site-header { position: fixed; z-index: 20; inset: 0 0 auto; height: var(--header-h); background: rgba(17,17,17,.91); border-bottom: 1px solid rgba(255,255,255,.07); backdrop-filter: blur(16px); }
+.site-header { position: fixed; z-index: 20; inset: 0 0 auto; height: var(--header-h); background: rgba(8, 8, 8, 0.92); border-bottom: 1px solid rgba(255, 255, 255, 0.06); backdrop-filter: blur(16px); }
 .nav { height: 100%; display: flex; align-items: center; justify-content: space-between; }
 
 .brand {
@@ -71,7 +71,7 @@ button { font: inherit; }
 .skip-link:focus { top: 10px; }
 
 .section { padding: 120px 0; border-bottom: 1px solid var(--line-soft); scroll-margin-top: var(--header-h); }
-.section-alt { background: #141414; }
+.section-alt { background: #0c0c0c; }
 
 /* Minimalist Section Watermarks */
 .has-watermark {
@@ -84,13 +84,13 @@ button { font: inherit; }
   right: max(2rem, 6vw);
   width: clamp(90px, 12vw, 150px);
   height: auto;
-  color: rgba(255, 255, 255, 0.14);
+  color: rgba(255, 255, 255, 0.24);
   pointer-events: none;
   user-select: none;
   transition: transform 0.6s cubic-bezier(0.22, 1, 0.36, 1), color 0.4s ease;
 }
 .has-watermark:hover .section-watermark {
-  color: rgba(255, 255, 255, 0.20);
+  color: rgba(255, 255, 255, 0.32);
   transform: translateY(-4px);
 }
 
@@ -132,7 +132,7 @@ p { margin: 0 0 20px; color: var(--muted); }
 .academic-overview p:last-child { align-self: end; margin: 0; }
 .subsection-head { display: flex; align-items: baseline; gap: 22px; margin: 10px 0 25px; }
 .subsection-head h3 { margin: 0; font: 600 19px Manrope, sans-serif; letter-spacing: -.035em; }
-.timeline { max-width: 920px; margin-left: 5px; border-left: 1px solid #454540; }
+.timeline { max-width: 920px; margin-left: 5px; border-left: 1px solid #3c3c38; }
 .timeline-item { display: grid; grid-template-columns: 145px 1fr; gap: 35px; padding: 0 0 48px 30px; position: relative; }
 .timeline-item:last-child { padding-bottom: 0; }
 .timeline-marker { position: absolute; width: 7px; height: 7px; border: 1px solid #d2d2c9; border-radius: 50%; background: var(--bg); left: -4px; top: 8px; }
@@ -148,7 +148,7 @@ p { margin: 0 0 20px; color: var(--muted); }
   justify-content: space-between;
   gap: 25px;
   padding: 23px 26px;
-  background: #191919;
+  background: #111111;
   border: 1px solid var(--line);
   border-radius: 3px;
   max-width: 630px;
@@ -171,7 +171,7 @@ p { margin: 0 0 20px; color: var(--muted); }
 .chess-intro .lead { margin: 0; }
 .chess-intro p:last-child { align-self: end; margin: 0; }
 .rating-columns { display: grid; grid-template-columns: 1fr 1fr; gap: 26px; align-items: stretch; }
-.rating-group { min-width: 0; background: transparent; padding: 23px 0 0; border: 0; border-top: 1px solid #4a4a44; border-radius: 0; }
+.rating-group { min-width: 0; background: transparent; padding: 23px 0 0; border: 0; border-top: 1px solid #3c3c38; border-radius: 0; }
 .group-title { display: flex; align-items: center; justify-content: space-between; gap: 15px; margin-bottom: 18px; }
 .group-title h4 { margin: 0; font: 600 18px Manrope, sans-serif; }
 .group-title > span { color: var(--faint); font-size: 9px; letter-spacing: .12em; }
@@ -184,8 +184,8 @@ p { margin: 0 0 20px; color: var(--muted); }
   flex-direction: column;
   min-width: 0;
   padding: 19px 16px 16px;
-  background: #171717;
-  border: 1px solid #30302d;
+  background: #101010;
+  border: 1px solid #262624;
   border-radius: 2px;
   transition: transform 0.25s cubic-bezier(0.22, 1, 0.36, 1), border-color 0.25s ease;
 }
@@ -208,13 +208,13 @@ p { margin: 0 0 20px; color: var(--muted); }
   min-height: 76px;
   padding: 14px 17px;
   margin-bottom: 10px;
-  border: 1px solid #55554e;
+  border: 1px solid #44443f;
   border-radius: 2px;
-  background: #171717;
+  background: #101010;
   transition: transform 0.25s cubic-bezier(0.22, 1, 0.36, 1), background .2s ease, border-color .2s ease;
 }
 .username-link:hover {
-  background: #242421;
+  background: #1a1a18;
   border-color: #a3a39a;
   transform: translateX(4px);
 }
@@ -235,13 +235,13 @@ p { margin: 0 0 20px; color: var(--muted); }
   gap: 20px;
   padding: 24px;
   min-height: 145px;
-  border: 1px solid #30302d;
+  border: 1px solid #262624;
   background: transparent;
   border-radius: 0;
   transition: transform 0.25s cubic-bezier(0.22, 1, 0.36, 1), border-color 0.25s ease, background-color 0.25s ease;
 }
 .achievement-card:hover {
-  background: #151515;
+  background: #0e0e0e;
   border-color: rgba(255, 255, 255, 0.22);
   transform: translateY(-3px);
 }
@@ -310,9 +310,9 @@ p { margin: 0 0 20px; color: var(--muted); }
   :root { --header-h: 66px; }
   .container { width: min(100% - 40px, var(--max)); }
   .menu-toggle { display: block; }
-  .nav-links { display: none; position: absolute; top: var(--header-h); left: 0; right: 0; padding: 15px 20px 22px; background: #151515; border-bottom: 1px solid var(--line); flex-direction: column; align-items: stretch; gap: 0; }
+  .nav-links { display: none; position: absolute; top: var(--header-h); left: 0; right: 0; padding: 15px 20px 22px; background: #0c0c0c; border-bottom: 1px solid var(--line); flex-direction: column; align-items: stretch; gap: 0; }
   .nav-links.open { display: flex; }
-  .nav-links li { border-bottom: 1px solid #292925; }
+  .nav-links li { border-bottom: 1px solid #1f1f1c; }
   .nav-link { display: block; padding: 11px 2px; font-size: 12px; }
   .nav-link::after { display: none; }
   .menu-toggle[aria-expanded="true"] span:first-child { transform: translateY(3.5px) rotate(45deg); }
