@@ -26,7 +26,7 @@ button { font: inherit; }
 }
 
 .container { width: min(var(--max), calc(100% - 64px)); margin-inline: auto; }
-.site-header { position: fixed; z-index: 20; inset: 0 0 auto; height: var(--header-h); background: rgba(5, 5, 5, 0.94); border-bottom: 1px solid rgba(255, 255, 255, 0.06); backdrop-filter: blur(16px); }
+.site-header { position: fixed; z-index: 20; inset: 0 0 auto; height: var(--header-h); background: rgba(5, 5, 5, .94); border-bottom: 1px solid rgba(255, 255, 255, .07); backdrop-filter: blur(16px); }
 .nav { height: 100%; display: flex; align-items: center; justify-content: space-between; }
 
 .brand {
@@ -84,14 +84,13 @@ button { font: inherit; }
   right: max(2rem, 6vw);
   width: clamp(90px, 12vw, 150px);
   height: auto;
-  color: rgba(255, 255, 255, 0.35);
-  opacity: 1;
+  color: rgba(255, 255, 255, 0.32);
   pointer-events: none;
   user-select: none;
   transition: transform 0.6s cubic-bezier(0.22, 1, 0.36, 1), color 0.4s ease;
 }
 .has-watermark:hover .section-watermark {
-  color: rgba(255, 255, 255, 0.48);
+  color: rgba(255, 255, 255, 0.45);
   transform: translateY(-4px);
 }
 
@@ -297,8 +296,8 @@ p { margin: 0 0 20px; color: var(--muted); }
 .back-top { color: #999990; font-size: 13px; letter-spacing: .13em; transition: color .2s, transform 0.25s cubic-bezier(0.22, 1, 0.36, 1); }
 .back-top:hover { color: var(--text); transform: translateY(-3px); }
 
-html.js-ready .reveal { opacity: 0; transform: translateY(16px); transition: opacity .65s ease, transform .65s ease; }
-html.js-ready .reveal.is-visible { opacity: 1; transform: none; }
+.reveal { opacity: 0; transform: translateY(16px); transition: opacity .65s ease, transform .65s ease; }
+.reveal.is-visible { opacity: 1; transform: none; }
 
 @media (max-width: 900px) {
   .nav-links { gap: 13px; }
@@ -354,5 +353,5 @@ html.js-ready .reveal.is-visible { opacity: 1; transform: none; }
 
 @media (prefers-reduced-motion: reduce) {
   *, *::before, *::after { scroll-behavior: auto !important; transition-duration: .01ms !important; animation-duration: .01ms !important; animation-iteration-count: 1 !important; }
-  html.js-ready .reveal { opacity: 1; transform: none; }
+  .reveal { opacity: 1; transform: none; }
 }
