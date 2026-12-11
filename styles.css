@@ -1,14 +1,14 @@
 /* Sourjya Mukherjee — personal portfolio */
 :root {
   color-scheme: dark;
-  --bg: #080808;
-  --panel: #101010;
-  --panel-2: #141414;
+  --bg: #050505;
+  --panel: #0a0a0a;
+  --panel-2: #0e0e0e;
   --text: #efefeb;
   --muted: #a1a19b;
   --faint: #777771;
-  --line: #282825;
-  --line-soft: #1d1d1b;
+  --line: #242421;
+  --line-soft: #181816;
   --accent: #d6d6ce;
   --max: 1160px;
   --header-h: 76px;
@@ -26,7 +26,7 @@ button { font: inherit; }
 }
 
 .container { width: min(var(--max), calc(100% - 64px)); margin-inline: auto; }
-.site-header { position: fixed; z-index: 20; inset: 0 0 auto; height: var(--header-h); background: rgba(8, 8, 8, 0.92); border-bottom: 1px solid rgba(255, 255, 255, 0.06); backdrop-filter: blur(16px); }
+.site-header { position: fixed; z-index: 20; inset: 0 0 auto; height: var(--header-h); background: rgba(5, 5, 5, 0.94); border-bottom: 1px solid rgba(255, 255, 255, 0.06); backdrop-filter: blur(16px); }
 .nav { height: 100%; display: flex; align-items: center; justify-content: space-between; }
 
 .brand {
@@ -71,7 +71,7 @@ button { font: inherit; }
 .skip-link:focus { top: 10px; }
 
 .section { padding: 120px 0; border-bottom: 1px solid var(--line-soft); scroll-margin-top: var(--header-h); }
-.section-alt { background: #0c0c0c; }
+.section-alt { background: #080808; }
 
 /* Minimalist Section Watermarks */
 .has-watermark {
@@ -84,13 +84,14 @@ button { font: inherit; }
   right: max(2rem, 6vw);
   width: clamp(90px, 12vw, 150px);
   height: auto;
-  color: rgba(255, 255, 255, 0.24);
+  color: rgba(255, 255, 255, 0.35);
+  opacity: 1;
   pointer-events: none;
   user-select: none;
   transition: transform 0.6s cubic-bezier(0.22, 1, 0.36, 1), color 0.4s ease;
 }
 .has-watermark:hover .section-watermark {
-  color: rgba(255, 255, 255, 0.32);
+  color: rgba(255, 255, 255, 0.48);
   transform: translateY(-4px);
 }
 
@@ -148,7 +149,7 @@ p { margin: 0 0 20px; color: var(--muted); }
   justify-content: space-between;
   gap: 25px;
   padding: 23px 26px;
-  background: #111111;
+  background: #0c0c0c;
   border: 1px solid var(--line);
   border-radius: 3px;
   max-width: 630px;
@@ -184,8 +185,8 @@ p { margin: 0 0 20px; color: var(--muted); }
   flex-direction: column;
   min-width: 0;
   padding: 19px 16px 16px;
-  background: #101010;
-  border: 1px solid #262624;
+  background: #0a0a0a;
+  border: 1px solid #242421;
   border-radius: 2px;
   transition: transform 0.25s cubic-bezier(0.22, 1, 0.36, 1), border-color 0.25s ease;
 }
@@ -210,11 +211,11 @@ p { margin: 0 0 20px; color: var(--muted); }
   margin-bottom: 10px;
   border: 1px solid #44443f;
   border-radius: 2px;
-  background: #101010;
+  background: #0a0a0a;
   transition: transform 0.25s cubic-bezier(0.22, 1, 0.36, 1), background .2s ease, border-color .2s ease;
 }
 .username-link:hover {
-  background: #1a1a18;
+  background: #161614;
   border-color: #a3a39a;
   transform: translateX(4px);
 }
@@ -235,13 +236,13 @@ p { margin: 0 0 20px; color: var(--muted); }
   gap: 20px;
   padding: 24px;
   min-height: 145px;
-  border: 1px solid #262624;
+  border: 1px solid #242421;
   background: transparent;
   border-radius: 0;
   transition: transform 0.25s cubic-bezier(0.22, 1, 0.36, 1), border-color 0.25s ease, background-color 0.25s ease;
 }
 .achievement-card:hover {
-  background: #0e0e0e;
+  background: #0b0b0b;
   border-color: rgba(255, 255, 255, 0.22);
   transform: translateY(-3px);
 }
@@ -310,9 +311,9 @@ html.js-ready .reveal.is-visible { opacity: 1; transform: none; }
   :root { --header-h: 66px; }
   .container { width: min(100% - 40px, var(--max)); }
   .menu-toggle { display: block; }
-  .nav-links { display: none; position: absolute; top: var(--header-h); left: 0; right: 0; padding: 15px 20px 22px; background: #0c0c0c; border-bottom: 1px solid var(--line); flex-direction: column; align-items: stretch; gap: 0; }
+  .nav-links { display: none; position: absolute; top: var(--header-h); left: 0; right: 0; padding: 15px 20px 22px; background: #080808; border-bottom: 1px solid var(--line); flex-direction: column; align-items: stretch; gap: 0; }
   .nav-links.open { display: flex; }
-  .nav-links li { border-bottom: 1px solid #1f1f1c; }
+  .nav-links li { border-bottom: 1px solid #1b1b18; }
   .nav-link { display: block; padding: 11px 2px; font-size: 12px; }
   .nav-link::after { display: none; }
   .menu-toggle[aria-expanded="true"] span:first-child { transform: translateY(3.5px) rotate(45deg); }
