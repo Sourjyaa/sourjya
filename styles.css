@@ -50,8 +50,9 @@ button { font: inherit; }
   width: auto;
   max-width: 150px;
   object-fit: contain;
-  filter: invert(1) contrast(1.15);
-  opacity: 0.92;
+  filter: invert(1) contrast(1.2);
+  mix-blend-mode: screen;
+  opacity: 0.95;
   transition: opacity 0.2s ease, transform 0.25s cubic-bezier(0.22, 1, 0.36, 1);
 }
 .brand:hover .brand-signature {
