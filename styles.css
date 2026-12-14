@@ -1,4 +1,5 @@
 
+/* Sourjya Mukherjee — personal portfolio */
 :root {
   color-scheme: dark;
   --bg: #050505;
@@ -39,20 +40,18 @@ button { font: inherit; }
   opacity: 0.8;
   transform: translateY(-1px);
 }
-
-/* Navbar signature */
-.brand-signature {
-  display: block;
-  width: 125px;
-  height: auto;
-  max-height: 38px;
-  object-fit: contain;
-}
-
 .brand-logo {
   display: block;
   width: 28px;
   height: 28px;
+}
+
+.brand-signature {
+  display: block;
+  width: 155px;
+  height: auto;
+  max-height: 46px;
+  object-fit: contain;
 }
 
 .nav-links { display: flex; align-items: center; gap: clamp(14px, 2.1vw, 29px); list-style: none; margin: 0; padding: 0; }
