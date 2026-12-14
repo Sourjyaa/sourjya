@@ -5,33 +5,26 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <meta name="theme-color" content="#050505">
   <title>Sourjya Mukherjee — Personal Portfolio</title>
-
-  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%23050505' stroke='%232a2a2a' stroke-width='2'/%3E%3Cpolygon points='33.5,11 16.5,21.5 16.5,33.5 29.5,41.5 34.5,38 23.5,31.2 23.5,24.8 33.5,18.5' fill='%23efefeb'/%3E%3Cpolygon points='30.5,53 47.5,42.5 47.5,30.5 34.5,22.5 29.5,26 40.5,32.8 30.5,45.5' fill='%23efefeb'/%3E%3C/svg%3E">
-
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%23050505' stroke='%232a2a2a' stroke-width='2'/%3E%3Cpolygon points='33.5,11 16.5,21.5 16.5,33.5 29.5,41.5 34.5,38 23.5,31.2 23.5,24.8 33.5,18.5' fill='%23efefeb'/%3E%3Cpolygon points='30.5,53 47.5,42.5 47.5,30.5 34.5,22.5 29.5,26 40.5,32.8 40.5,39.2 30.5,45.5' fill='%23efefeb'/%3E%3C/svg%3E">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
-
   <link rel="stylesheet" href="styles.css">
   <script src="script.js" defer></script>
 </head>
-
 <body>
-
   <a class="skip-link" href="#main">Skip to content</a>
-
   <header class="site-header">
     <nav class="nav container" aria-label="Main navigation">
-
-      <!-- Navbar Signature -->
       <a class="brand" href="#home" aria-label="Sourjya Mukherjee, home">
-        <img src="signature.webp" alt="Sourjya Mukherjee" class="brand-signature">
+        <svg class="brand-logo" viewBox="0 0 64 64" width="28" height="28" aria-hidden="true">
+          <polygon points="33.5,11 16.5,21.5 16.5,33.5 29.5,41.5 34.5,38 23.5,31.2 23.5,24.8 33.5,18.5" fill="currentColor"/>
+          <polygon points="30.5,53 47.5,42.5 47.5,30.5 34.5,22.5 29.5,26 40.5,32.8 40.5,39.2 30.5,45.5" fill="currentColor"/>
+        </svg>
       </a>
-
       <button class="menu-toggle" type="button" aria-label="Open navigation menu" aria-expanded="false" aria-controls="nav-links">
         <span></span><span></span>
       </button>
-
       <ul class="nav-links" id="nav-links">
         <li><a href="#home" class="nav-link active">Home</a></li>
         <li><a href="#about" class="nav-link">About</a></li>
@@ -41,13 +34,10 @@
         <li><a href="#pursuits" class="nav-link">Current Pursuits</a></li>
         <li><a href="#contact" class="nav-link">Contact</a></li>
       </ul>
-
     </nav>
   </header>
 
   <main id="main">
-
-    <!-- Home -->
     <section class="hero section" id="home" aria-labelledby="hero-title">
       <div class="container hero-inner">
         <h1 id="hero-title">Sourjya<br><span>Mukherjee.</span></h1>
@@ -56,18 +46,15 @@
       </div>
     </section>
 
-    <!-- About -->
     <section class="section has-watermark" id="about" aria-labelledby="about-title">
       <svg class="section-watermark" viewBox="0 0 120 120" fill="none" stroke="currentColor" stroke-width="1.3" aria-hidden="true">
         <path d="M78 42 V84 H36 V63 H63 V52.5 H52.5 V73.5" stroke-linecap="round" stroke-linejoin="round"/>
         <path d="M78 42 A36 36 0 0 1 114 78 A42 42 0 0 1 72 120 A54 54 0 0 1 18 66 A72 72 0 0 1 90 -6" stroke-linecap="round"/>
       </svg>
-
       <div class="container section-grid">
         <div class="section-heading">
           <h2 id="about-title">About<span class="period">.</span></h2>
         </div>
-
         <div class="section-content about-copy">
           <p class="lead">I'm Sourjya Mukherjee, A student from Kollkata, West Bengal, currently studying at H.M. Education Centre. I have a keen interest in Mathematics and Technology.</p>
           <p>A former competitive chess player, I have over a decade of experience in the game. Chess has shaped much of the way I approach challenges, teaching me to appreciate strategic thinking, patience, and problem-solving.</p>
@@ -76,17 +63,14 @@
       </div>
     </section>
 
-    <!-- Academics -->
     <section class="section section-alt has-watermark" id="academics" aria-labelledby="academics-title">
       <svg class="section-watermark" viewBox="0 0 120 120" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true">
         <path d="M35 32 H85 M48 32 V88 M72 32 V76 C72 84 78 88 85 88" stroke-linecap="round"/>
       </svg>
-
       <div class="container">
         <div class="section-heading full-heading">
           <h2 id="academics-title">Academics<span class="period">.</span></h2>
         </div>
-
         <div class="academic-overview">
           <p class="lead">I'm currently pursuing Class XI Science, with a curriculum centred around Physics, Chemistry, Mathematics and Computer Science.</p>
           <p>I have a particular interest in Mathematics and problem-solving. Alongside my academics, I'm currently honing my programming skills, with a primary focus on Python.</p>
@@ -95,7 +79,6 @@
         <div class="subsection-head">
           <h3>Academic achievements</h3>
         </div>
-
         <div class="timeline">
           <article class="timeline-item">
             <div class="timeline-marker"></div>
@@ -108,7 +91,6 @@
               </ul>
             </div>
           </article>
-
           <article class="timeline-item">
             <div class="timeline-marker"></div>
             <div class="timeline-date">CLASS X · 2026</div>
@@ -118,27 +100,21 @@
                 <strong class="big-number">97.6<small>%</small></strong>
                 <span class="result-caption">Best of Five</span>
               </div>
-              <div class="result-detail">
-                <span class="meta-label">MATHEMATICS</span>
-                <strong>99<span>/100</span></strong>
-              </div>
+              <div class="result-detail"><span class="meta-label">MATHEMATICS</span><strong>99<span>/100</span></strong></div>
             </div>
           </article>
         </div>
       </div>
     </section>
 
-    <!-- Chess -->
     <section class="section has-watermark" id="chess" aria-labelledby="chess-title">
       <svg class="section-watermark" viewBox="0 0 120 120" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true">
         <path d="M36 96 H84 M40 88 H80 L74 74 C72 64 78 52 74 40 L64 26 L56 34 L42 44 C38 48 40 56 46 56 L56 54 C54 64 46 72 42 82 Z" stroke-linecap="round" stroke-linejoin="round"/>
       </svg>
-
       <div class="container">
         <div class="section-heading full-heading">
           <h2 id="chess-title">Chess<span class="period">.</span></h2>
         </div>
-
         <div class="chess-intro">
           <p class="lead">Chess has been a significant part of my life for over a decade, shaping the way I think, approach challenges and solve problems.</p>
           <p>Although I've stepped away from regular over-the-board (OTB) competitions, my passion for the game remains as strong as ever. I continue to play actively online on Chess.com and occasionally coach aspiring players, primarily at the beginner and intermediate levels. I also offer practice games and personalised guidance to players looking to improve their understanding of the game.</p>
@@ -146,54 +122,22 @@
 
         <div class="rating-columns">
           <div class="rating-group">
-            <div class="group-title">
-              <h4>FIDE Ratings</h4>
-              <span>OVER-THE-BOARD</span>
-            </div>
-
+            <div class="group-title"><h4>FIDE Ratings</h4><span>OVER-THE-BOARD</span></div>
             <div class="rating-cards two">
-              <article class="rating-card">
-                <span class="rating-label">STANDARD</span>
-                <strong>1651</strong>
-                <span class="status">Inactive</span>
-              </article>
-              <article class="rating-card">
-                <span class="rating-label">RAPID</span>
-                <strong>1647</strong>
-                <span class="status">Inactive</span>
-              </article>
+              <article class="rating-card"><span class="rating-label">STANDARD</span><strong>1651</strong><span class="status">Inactive</span></article>
+              <article class="rating-card"><span class="rating-label">RAPID</span><strong>1647</strong><span class="status">Inactive</span></article>
             </div>
-
             <p class="fide-id"><span>FIDE ID</span><strong>25603230</strong></p>
           </div>
-
           <div class="rating-group chesscom-group">
-            <div class="group-title">
-              <h4>Chess.com</h4>
-              <span>ONLINE</span>
-            </div>
-
+            <div class="group-title"><h4>Chess.com</h4><span>ONLINE</span></div>
             <a class="username-link" href="https://www.chess.com/member/sourjya64" target="_blank" rel="noopener noreferrer">
-              <span>
-                <small>CHESS.COM USERNAME</small>
-                <strong>@Sourjya64</strong>
-              </span>
-              <span class="external-mark" aria-hidden="true">↗</span>
+              <span><small>CHESS.COM USERNAME</small><strong>@Sourjya64</strong></span><span class="external-mark" aria-hidden="true">↗</span>
             </a>
-
             <div class="rating-cards three">
-              <article class="rating-card">
-                <span class="rating-label">BULLET</span>
-                <strong>2502</strong>
-              </article>
-              <article class="rating-card">
-                <span class="rating-label">BLITZ</span>
-                <strong>2424</strong>
-              </article>
-              <article class="rating-card">
-                <span class="rating-label">RAPID</span>
-                <strong>2304</strong>
-              </article>
+              <article class="rating-card"><span class="rating-label">BULLET</span><strong>2502</strong></article>
+              <article class="rating-card"><span class="rating-label">BLITZ</span><strong>2424</strong></article>
+              <article class="rating-card"><span class="rating-label">RAPID</span><strong>2304</strong></article>
             </div>
           </div>
         </div>
@@ -201,67 +145,41 @@
         <div class="subsection-head accomplishments-head">
           <h3>Chess accomplishments</h3>
         </div>
-
         <div class="achievement-grid">
           <article class="achievement-card">
             <span class="achievement-year">2018</span>
-            <div>
-              <h4>30th FIDE West Bengal U9 State Chess Championship</h4>
-              <p class="achievement-result">4th Place</p>
-            </div>
+            <div><h4>30th FIDE West Bengal U9 State Chess Championship</h4><p class="achievement-result">4th Place</p></div>
           </article>
-
           <article class="achievement-card">
             <span class="achievement-year">2019</span>
-            <div>
-              <h4>28th The Telegraph School's Chess Championship</h4>
-              <p class="achievement-category">U10 Category</p>
-              <p class="achievement-result">1st Place</p>
-            </div>
+            <div><h4>28th The Telegraph School's Chess Championship</h4><p class="achievement-category">U10 Category</p><p class="achievement-result">1st Place</p></div>
           </article>
-
           <article class="achievement-card">
             <span class="achievement-year">2022</span>
-            <div>
-              <h4>13th KIIT International Chess Festival</h4>
-              <p class="achievement-category">400+ participants</p>
-              <p class="achievement-result">29th · 2nd in my category</p>
-            </div>
+            <div><h4>13th KIIT International Chess Festival</h4><p class="achievement-category">400+ participants</p><p class="achievement-result">29th · 2nd in my category</p></div>
           </article>
-
           <article class="achievement-card achievement-extra">
             <span class="achievement-year">Nationals</span>
-            <div>
-              <h4>National Championships</h4>
-              <p class="achievement-result">Participated on 3 occasions.</p>
-            </div>
+            <div><h4>National Championships</h4><p class="achievement-result">Participated on 3 occasions.</p></div>
           </article>
-
           <article class="achievement-card achievement-extra">
             <span class="achievement-year">SCHOOL</span>
-            <div>
-              <h4>Intra-School Chess Championship</h4>
-              <p class="achievement-result">(x4) Won every edition in which I participated.</p>
-            </div>
+            <div><h4>Intra-School Chess Championship</h4><p class="achievement-result">(x4) Won every edition in which I participated.</p></div>
           </article>
         </div>
-
         <p class="chess-note">In addition to these achievements, I've secured several other notable finishes across age-group, rating and open-category tournaments.</p>
       </div>
     </section>
 
-    <!-- Interests -->
     <section class="section section-alt has-watermark" id="interests" aria-labelledby="interests-title">
       <svg class="section-watermark" viewBox="0 0 120 120" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true">
         <rect x="24" y="34" width="72" height="52" rx="4"/>
         <path d="M24 46 H96 M24 74 H96 M38 34 V46 M54 34 V46 M70 34 V46 M86 34 V46 M38 74 V86 M54 74 V86 M70 74 V86 M86 74 V86"/>
       </svg>
-
       <div class="container">
         <div class="section-heading full-heading">
           <h2 id="interests-title">Interests<span class="period">.</span></h2>
         </div>
-
         <div class="interests-copy">
           <p class="lead">Beyond my interests in Mathematics, Technology and Chess, I enjoy a variety of things outside academics.</p>
           <p>I'm a keen sports enthusiast and love both watching and playing Cricket, Football, Badminton and Tennis.</p>
@@ -271,17 +189,14 @@
       </div>
     </section>
 
-    <!-- Current Pursuits -->
     <section class="section has-watermark" id="pursuits" aria-labelledby="pursuits-title">
       <svg class="section-watermark" viewBox="0 0 120 120" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true">
         <path d="M44 38 L24 60 L44 82 M76 38 L96 60 L76 82 M66 32 L54 88" stroke-linecap="round" stroke-linejoin="round"/>
       </svg>
-
       <div class="container section-grid pursuits-grid">
         <div class="section-heading">
           <h2 id="pursuits-title">Current Pursuits<span class="period">.</span></h2>
         </div>
-
         <div class="section-content pursuits-content">
           <p class="lead">I'm currently pursuing my academics while developing my understanding of programming, particularly Python, and the fundamentals of Artificial Intelligence.</p>
           <p>Alongside this, I continue to play chess actively online.</p>
@@ -289,48 +204,29 @@
       </div>
     </section>
 
-    <!-- Contact -->
     <section class="section contact-section section-alt" id="contact" aria-labelledby="contact-title">
       <div class="container">
         <div class="section-heading full-heading">
           <h2 id="contact-title">Contact<span class="period">.</span></h2>
         </div>
-
         <div class="contact-layout">
           <div class="contact-links">
-            <a class="contact-link" href="mailto:sourjyasapein@gmail.com">
-              <span>
-                <small>EMAIL</small>
-                <strong>sourjyasapein@gmail.com</strong>
-              </span>
-              <span class="contact-arrow">↗</span>
-            </a>
-
-            <a class="contact-link" href="https://wa.me/sourjyaa" target="_blank" rel="noopener noreferrer">
-              <span>
-                <small>WHATSAPP</small>
-                <strong>@sourjyaa</strong>
-              </span>
-              <span class="contact-arrow">↗</span>
-            </a>
+            <a class="contact-link" href="mailto:sourjyasapein@gmail.com"><span><small>EMAIL</small><strong>sourjyasapein@gmail.com</strong></span><span class="contact-arrow">↗</span></a>
+            <a class="contact-link" href="https://wa.me/sourjyaa" target="_blank" rel="noopener noreferrer"><span><small>WHATSAPP</small><strong>@sourjyaa</strong></span><span class="contact-arrow">↗</span></a>
           </div>
         </div>
-
         <footer class="footer">
           <a class="brand" href="#home" aria-label="Sourjya Mukherjee, home">
             <svg class="brand-logo" viewBox="0 0 64 64" width="24" height="24" aria-hidden="true">
               <polygon points="33.5,11 16.5,21.5 16.5,33.5 29.5,41.5 34.5,38 23.5,31.2 23.5,24.8 33.5,18.5" fill="currentColor"/>
-              <polygon points="30.5,53 47.5,42.5 47.5,30.5 34.5,22.5 29.5,26 40.5,32.8 30.5,45.5" fill="currentColor"/>
+              <polygon points="30.5,53 47.5,42.5 47.5,30.5 34.5,22.5 29.5,26 40.5,32.8 40.5,39.2 30.5,45.5" fill="currentColor"/>
             </svg>
           </a>
-
           <p>© <span id="year">2026</span> Sourjya Mukherjee</p>
           <a href="#home" class="back-top" aria-label="Back to top">↑</a>
         </footer>
       </div>
     </section>
-
   </main>
-
 </body>
 </html>
